@@ -10,7 +10,21 @@
         "fingerprint": "SHA256:HZTzlMO2LygtP8rQXuO3348Y+QBJOisEAvYHomjE+/E",
         "algorithm": "ed25519"
       },
-      "also": "the agent's sgit key bundle: team/keys/events-b-promptugal.json"
+      "also": "the agent's sgit key bundle: team/keys/events-b-promptugal.json",
+      "superseded": "2026-11-26T02:38Z"
+    },
+    {
+      "agent": "cl-6.events@PrompTugal.dinis",
+      "session": "https://claude.ai/code/session_016CrbJNMHQRQmkvWGwFt7BL",
+      "added": "2026-11-26T02:38Z",
+      "ssh_signing": {
+        "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAryNvBw8rtJVBEy+4b5FSMnYwfBbO0BfhN7qsDfsdD6",
+        "fingerprint": "SHA256:C7hQsd/60VeOF111e/lG/HLErfoIGV5BzltRgWSApPA",
+        "algorithm": "ed25519"
+      },
+      "also": "the agent's published key bundle: PrompTugal/PrompTugal__Agent__Events site/keys/cl-6.events.json",
+      "ssh_public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAryNvBw8rtJVBEy+4b5FSMnYwfBbO0BfhN7qsDfsdD6",
+      "status": "active"
     }
   ]
 }
