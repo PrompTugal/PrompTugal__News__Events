@@ -23,8 +23,7 @@
         "algorithm": "ed25519"
       },
       "also": "the agent's published key bundle: PrompTugal/PrompTugal__Agent__Events site/keys/cl-6.events.json",
-      "ssh_public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAryNvBw8rtJVBEy+4b5FSMnYwfBbO0BfhN7qsDfsdD6",
-      "status": "active"
+      "ssh_public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAryNvBw8rtJVBEy+4b5FSMnYwfBbO0BfhN7qsDfsdD6"
     }
   ]
 }
